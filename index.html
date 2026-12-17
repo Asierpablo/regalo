@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Regalo para aita y ama</title>
-<meta name="claude:search" content="Tarjeta de regalo digital que desvela, pista a pista, una escapada de fin de semana a Madrid para ver un musical. Se desliza como un mazo de tarjetas con un rasca y gana, una cuenta atrás y un mensaje final. Estética de sabana al atardecer y entrada de teatro.">
+<meta name="claude:search" content="Tarjeta de regalo digital que desvela, pista a pista, una escapada de fin de semana a Madrid para ver un musical. Se desliza como un mazo de tarjetas con un rasca y gana, una cuenta atrás y un mensaje final. Estética de paquete de regalo navideño y entrada de teatro.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -33,9 +33,9 @@ button:focus-visible,.btn:focus-visible{outline:3px solid var(--sun);outline-off
 .go{background:var(--sun);color:#2a1006}
 .ghost{background:transparent;color:var(--ink);border:1.5px solid rgba(255,244,226,.45)}
 nav{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(5vw,16px) calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(28,13,8,.92) 40%);z-index:5}
-#dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
-#dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,244,226,.3)}
-#dots i.on{background:var(--sun);width:26px;border-radius:5px}
+#dots{display:flex;gap:5px;justify-content:center}
+#dots i{flex:none;width:8px;height:8px;border-radius:50%;background:rgba(255,244,226,.3)}
+#dots i.on{background:var(--sun);width:20px;border-radius:4px}
 nav button{padding:0 18px;font-size:16px;white-space:nowrap;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 #prev{background:#fff4e2;color:#2a1006}
 #next{background:var(--sun);color:#2a1006}
@@ -46,40 +46,39 @@ nav button{padding:0 18px;font-size:16px;white-space:nowrap;flex:none;box-shadow
 
 <!-- 0 · Portada -->
 <style>
-.cover{background:linear-gradient(#ffd27a,#f6a648 55%,#e9813a)}
-.scene{position:absolute;left:0;right:0;bottom:0;height:46%}
+.cover{background:#8e1b24}
+.scene{position:absolute;left:0;right:0;bottom:0;height:42%}
 .scene svg{width:100%;height:100%;display:block}
 .cover .inner{position:relative;margin:0 auto auto;padding-top:clamp(36px,9vh,90px)}
-.cover h1{font-size:clamp(44px,11vw,76px);color:#2a1006}
-.cover .lead{color:#3d1608;font-size:19px}
-.cover .go{background:#2a1006;color:var(--sun);align-self:flex-start}
+.cover h1{font-size:clamp(44px,11vw,76px);color:#fff4e2}
+.cover .lead{color:#f6d9c4;font-size:19px}
+.cover .go{background:var(--sun);color:#2a1006;align-self:flex-start}
 </style>
 <section class="card cover" aria-label="Portada">
   <div class="scene" aria-hidden="true">
     <svg viewBox="0 0 1000 320" preserveAspectRatio="xMidYMax slice">
-      <defs><radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c9" stop-opacity=".9"/><stop offset="1" stop-color="#fff3c9" stop-opacity="0"/></radialGradient></defs>
-      <circle cx="560" cy="150" r="145" fill="url(#glow)"/>
-      <circle cx="560" cy="150" r="96" fill="#fff0c4"/>
-      <path d="M0 172 Q150 142 300 162 T600 152 T1000 160 V320 H0Z" fill="#e07a3c"/>
-      <path d="M0 202 Q150 180 300 196 Q450 214 600 190 Q760 170 1000 184 V320 H0Z" fill="#b5492a"/>
-      <g fill="#7a2c18" transform="translate(330 -300)"><path d="M92 492 l2 -24 l-6 -2 l-1 -26 q0 -6 5 -8 l8 -2 l1 4 l-6 2 l1 26 l14 0 q6 0 7 6 l1 24 h-3 l-2 -18 l-14 0 l-2 18z"/>
-        <path d="M128 496 l2 -18 l-5 -2 l-1 -20 q0 -5 4 -6 l6 -1 l1 3 l-5 1 l1 20 l10 0 q5 0 5 5 l1 18 h-3 l-1 -14 l-10 0 l-2 14z"/></g>
-      <g fill="#7a2c18" transform="translate(706 -204) scale(.8)"><path d="M92 492 l2 -24 l-6 -2 l-1 -26 q0 -6 5 -8 l8 -2 l1 4 l-6 2 l1 26 l14 0 q6 0 7 6 l1 24 h-3 l-2 -18 l-14 0 l-2 18z"/>
-        <path d="M128 496 l2 -18 l-5 -2 l-1 -20 q0 -5 4 -6 l6 -1 l1 3 l-5 1 l1 20 l10 0 q5 0 5 5 l1 18 h-3 l-1 -14 l-10 0 l-2 14z"/></g>
-      <g fill="#3a140a" transform="translate(380 -306)"><path d="M318 512 c2 -26 -4 -44 -16 -58 l4 -2 c10 10 16 22 18 36 c3 -14 9 -26 20 -34 l3 3 c-14 12 -18 30 -16 55z"/>
-        <path d="M262 452 q16 -16 52 -14 q20 -14 52 -4 q22 2 30 14 q-12 8 -40 6 q-30 6 -58 2 q-26 4 -36 -4z"/></g>
-      <g fill="#3a140a" transform="translate(-170 -296) scale(.9)"><path d="M318 512 c2 -26 -4 -44 -16 -58 l4 -2 c10 10 16 22 18 36 c3 -14 9 -26 20 -34 l3 3 c-14 12 -18 30 -16 55z"/>
-        <path d="M262 452 q16 -16 52 -14 q20 -14 52 -4 q22 2 30 14 q-12 8 -40 6 q-30 6 -58 2 q-26 4 -36 -4z"/></g>
-      <g fill="#3a140a" transform="translate(660 -206) scale(.75)"><path d="M318 512 c2 -26 -4 -44 -16 -58 l4 -2 c10 10 16 22 18 36 c3 -14 9 -26 20 -34 l3 3 c-14 12 -18 30 -16 55z"/>
-        <path d="M262 452 q16 -16 52 -14 q20 -14 52 -4 q22 2 30 14 q-12 8 -40 6 q-30 6 -58 2 q-26 4 -36 -4z"/></g>
-      <path d="M0 242 Q250 222 500 238 T1000 230 V320 H0Z" fill="#2a1006"/>
-      <g stroke="#2a1006" stroke-width="2.4" fill="none" stroke-linecap="round">
-        <path d="M640 70 q8 -7 14 0 q6 -7 14 0"/><path d="M676 46 q6 -5 11 0 q5 -5 11 0"/><path d="M616 96 q5 -4 9 0 q4 -4 9 0"/>
+      <g fill="#e9b44c">
+        <circle cx="120" cy="60" r="5"/><circle cx="260" cy="120" r="4"/><circle cx="380" cy="40" r="3"/><circle cx="840" cy="70" r="5"/><circle cx="930" cy="150" r="4"/><circle cx="760" cy="30" r="3"/><circle cx="60" cy="200" r="4"/><circle cx="330" cy="210" r="3"/><circle cx="880" cy="240" r="3"/>
+        <rect x="190" y="160" width="10" height="4" transform="rotate(30 195 162)"/><rect x="700" y="110" width="10" height="4" transform="rotate(-40 705 112)"/><rect x="470" y="40" width="10" height="4" transform="rotate(60 475 42)"/><rect x="960" y="40" width="10" height="4" transform="rotate(20 965 42)"/>
       </g>
+      <g fill="#ffd98a" opacity=".85">
+        <path d="M150 140 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z"/><path d="M800 180 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/><path d="M420 120 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3z"/>
+      </g>
+      <g transform="translate(-100 0)"><ellipse cx="600" cy="318" rx="210" ry="16" fill="#5c0f16"/>
+      <rect x="470" y="160" width="260" height="160" fill="#c7363f"/>
+      <rect x="640" y="160" width="90" height="160" fill="#a82a33"/>
+      <rect x="452" y="126" width="296" height="44" rx="4" fill="#d9454e"/>
+      <rect x="452" y="160" width="296" height="10" fill="#a82a33" opacity=".6"/>
+      <rect x="586" y="126" width="28" height="194" fill="#e9b44c"/>
+      <rect x="604" y="126" width="10" height="194" fill="#c98f2a"/>
+      <path d="M600 128 C560 70 500 80 520 112 C534 134 576 132 600 128Z" fill="#e9b44c"/>
+      <path d="M600 128 C640 70 700 80 680 112 C666 134 624 132 600 128Z" fill="#d9a23e"/>
+      <path d="M600 128 L572 170 L586 172Z M600 128 L630 170 L616 172Z" fill="#c98f2a"/>
+      <circle cx="600" cy="126" r="12" fill="#f7d57a"/></g>
     </svg>
   </div>
   <div class="inner">
-    <p class="step" style="color:#3d1608">Nochebuena 2026</p>
+    <p class="step" style="color:var(--sun)">Nochebuena 2026</p>
     <h1>Aita, ama:<br>este año el regalo no cabe bajo el árbol</h1>
     <p class="lead">Tenemos algo para vosotros. Pasad las tarjetas una a una, sin haceros trampas.</p>
     <button class="go" data-next>Empezar</button>
@@ -164,12 +163,36 @@ nav button{padding:0 18px;font-size:16px;white-space:nowrap;flex:none;box-shadow
 .prize span{font-size:16px}
 #sc{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .6s}
 #sc.gone{opacity:0;pointer-events:none}
+.prize{visibility:hidden}.scratch.ready .prize{visibility:visible}
+.c3 .inner{position:relative;z-index:1}
+.rs{position:absolute;left:0;right:0;bottom:0;height:26%;opacity:0;transition:opacity 1.2s;pointer-events:none}.rs svg{width:100%;height:100%;display:block}.c3.won .rs{opacity:1}
 .c3 .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 #after{display:none;flex-direction:column;gap:10px}
 #after.on{display:flex}
 #after p{font:clamp(26px,6vw,36px)/1.15 "DM Serif Display",Georgia,serif;color:var(--sun)}
 </style>
 <section class="card c3" aria-label="Pista 3: el sábado por la noche">
+  <div class="rs" aria-hidden="true"><svg viewBox="0 0 1000 320" preserveAspectRatio="xMidYMax slice">
+      <defs><radialGradient id="glow2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c9" stop-opacity=".9"/><stop offset="1" stop-color="#fff3c9" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="560" cy="150" r="145" fill="url(#glow2)"/>
+      <circle cx="560" cy="150" r="96" fill="#fff0c4"/>
+      <path d="M0 172 Q150 142 300 162 T600 152 T1000 160 V320 H0Z" fill="#e07a3c"/>
+      <path d="M0 202 Q150 180 300 196 Q450 214 600 190 Q760 170 1000 184 V320 H0Z" fill="#b5492a"/>
+      <g fill="#7a2c18" transform="translate(330 -300)"><path d="M92 492 l2 -24 l-6 -2 l-1 -26 q0 -6 5 -8 l8 -2 l1 4 l-6 2 l1 26 l14 0 q6 0 7 6 l1 24 h-3 l-2 -18 l-14 0 l-2 18z"/>
+        <path d="M128 496 l2 -18 l-5 -2 l-1 -20 q0 -5 4 -6 l6 -1 l1 3 l-5 1 l1 20 l10 0 q5 0 5 5 l1 18 h-3 l-1 -14 l-10 0 l-2 14z"/></g>
+      <g fill="#7a2c18" transform="translate(706 -204) scale(.8)"><path d="M92 492 l2 -24 l-6 -2 l-1 -26 q0 -6 5 -8 l8 -2 l1 4 l-6 2 l1 26 l14 0 q6 0 7 6 l1 24 h-3 l-2 -18 l-14 0 l-2 18z"/>
+        <path d="M128 496 l2 -18 l-5 -2 l-1 -20 q0 -5 4 -6 l6 -1 l1 3 l-5 1 l1 20 l10 0 q5 0 5 5 l1 18 h-3 l-1 -14 l-10 0 l-2 14z"/></g>
+      <g fill="#3a140a" transform="translate(380 -306)"><path d="M318 512 c2 -26 -4 -44 -16 -58 l4 -2 c10 10 16 22 18 36 c3 -14 9 -26 20 -34 l3 3 c-14 12 -18 30 -16 55z"/>
+        <path d="M262 452 q16 -16 52 -14 q20 -14 52 -4 q22 2 30 14 q-12 8 -40 6 q-30 6 -58 2 q-26 4 -36 -4z"/></g>
+      <g fill="#3a140a" transform="translate(-170 -296) scale(.9)"><path d="M318 512 c2 -26 -4 -44 -16 -58 l4 -2 c10 10 16 22 18 36 c3 -14 9 -26 20 -34 l3 3 c-14 12 -18 30 -16 55z"/>
+        <path d="M262 452 q16 -16 52 -14 q20 -14 52 -4 q22 2 30 14 q-12 8 -40 6 q-30 6 -58 2 q-26 4 -36 -4z"/></g>
+      <g fill="#3a140a" transform="translate(660 -206) scale(.75)"><path d="M318 512 c2 -26 -4 -44 -16 -58 l4 -2 c10 10 16 22 18 36 c3 -14 9 -26 20 -34 l3 3 c-14 12 -18 30 -16 55z"/>
+        <path d="M262 452 q16 -16 52 -14 q20 -14 52 -4 q22 2 30 14 q-12 8 -40 6 q-30 6 -58 2 q-26 4 -36 -4z"/></g>
+      <path d="M0 242 Q250 222 500 238 T1000 230 V320 H0Z" fill="#2a1006"/>
+      <g stroke="#2a1006" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M640 70 q8 -7 14 0 q6 -7 14 0"/><path d="M676 46 q6 -5 11 0 q5 -5 11 0"/><path d="M616 96 q5 -4 9 0 q4 -4 9 0"/>
+      </g>
+    </svg></div>
   <div class="inner">
     <p class="step">Pista 3 de 3</p>
     <h2>Y el sábado a las 21:00…</h2>
@@ -298,9 +321,9 @@ const ctx=sc.getContext('2d');let done=false,drawing=false;
 const paint=()=>{const r=sc.getBoundingClientRect();if(!r.width)return;const d=devicePixelRatio||1;sc.width=r.width*d;sc.height=r.height*d;ctx.setTransform(d,0,0,d,0,0);
   const g=ctx.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#e9b44c');g.addColorStop(.5,'#f7dc8f');g.addColorStop(1,'#c98f2a');
   ctx.globalCompositeOperation='source-over';ctx.fillStyle=g;ctx.fillRect(0,0,r.width,r.height);
-  ctx.fillStyle='rgba(90,31,16,.75)';ctx.font='600 18px "Work Sans",sans-serif';ctx.textAlign='center';ctx.fillText('Rasca aquí',r.width/2,r.height/2+6);
+  sc.parentElement.classList.add('ready');ctx.fillStyle='rgba(90,31,16,.75)';ctx.font='600 18px "Work Sans",sans-serif';ctx.textAlign='center';ctx.fillText('Rasca aquí',r.width/2,r.height/2+6);
   for(let i=0;i<40;i++){ctx.fillStyle='rgba(255,255,255,.25)';ctx.beginPath();ctx.arc(Math.random()*r.width,Math.random()*r.height,1.5,0,7);ctx.fill()}};
-const win=()=>{if(done)return;done=true;sc.classList.add('gone');after.classList.add('on')};
+const win=()=>{if(done)return;done=true;sc.parentElement.classList.add('ready');sc.classList.add('gone');after.classList.add('on');sc.closest('.card').classList.add('won')};
 const check=()=>{const d=ctx.getImageData(0,0,sc.width,sc.height).data;let c=0;for(let i=3;i<d.length;i+=64)if(d[i]===0)c++;if(c/(d.length/64)>.45)win()};
 const scratch=e=>{if(!drawing||done)return;const r=sc.getBoundingClientRect();ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(e.clientX-r.left,e.clientY-r.top,24,0,7);ctx.fill()};
 sc.addEventListener('pointerdown',e=>{drawing=true;sc.setPointerCapture(e.pointerId);scratch(e)});
