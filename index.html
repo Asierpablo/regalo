@@ -32,14 +32,13 @@ button:focus-visible,.btn:focus-visible{outline:3px solid var(--sun);outline-off
 .lead{font-size:18px;color:var(--soft);max-width:34ch}
 .go{background:var(--sun);color:#2a1006}
 .ghost{background:transparent;color:var(--ink);border:1.5px solid rgba(255,244,226,.45)}
-nav{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(5vw,16px) calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(28,13,8,.92) 40%);z-index:5}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;pointer-events:none;padding:14px max(5vw,16px) calc(14px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,rgba(28,13,8,.92) 40%);z-index:5}
 #dots{display:flex;gap:5px;justify-content:center}
 #dots i{flex:none;width:8px;height:8px;border-radius:50%;background:rgba(255,244,226,.3)}
 #dots i.on{background:var(--sun);width:20px;border-radius:4px}
-nav button{padding:0 18px;font-size:16px;white-space:nowrap;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.35)}
-#prev{background:#fff4e2;color:#2a1006}
-#next{background:var(--sun);color:#2a1006}
-#prev:disabled{visibility:hidden}
+#hint{margin:0;font:600 15px/1 "Work Sans",system-ui,sans-serif;color:#fff4e2;background:rgba(42,16,6,.55);padding:9px 16px;border-radius:999px;animation:nudge 1.6s ease-in-out infinite}
+#hint.end{animation:none}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}
 </style>
 
 <main id="deck">
@@ -294,21 +293,20 @@ nav button{padding:0 18px;font-size:16px;white-space:nowrap;flex:none;box-shadow
 </main>
 
 <nav>
-  <button id="prev">‹ Anterior</button>
+  <p id="hint">Desliza para pasar →</p>
   <div id="dots"></div>
-  <button id="next">Siguiente ›</button>
 </nav>
 
 <script>
 {
 const deck=document.getElementById('deck'),cards=[...deck.querySelectorAll('.card')],dots=document.getElementById('dots');
-const prev=document.getElementById('prev'),next=document.getElementById('next');
+const hint=document.getElementById('hint');
 dots.innerHTML=cards.map(()=>'<i></i>').join('');
 let cur=0;
 const go=i=>{i=Math.max(0,Math.min(cards.length-1,i));deck.scrollTo({left:i*deck.clientWidth})};
-const mark=()=>{cur=Math.round(deck.scrollLeft/deck.clientWidth);[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===cur));prev.disabled=cur===0;next.textContent=cur===cards.length-1?'Al principio ↺':'Siguiente ›'};
+const mark=()=>{cur=Math.round(deck.scrollLeft/deck.clientWidth);[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===cur));const last=cur===cards.length-1;hint.textContent=last?'← Desliza para volver':cur===0?'Desliza para pasar →':'← Desliza →';hint.classList.toggle('end',last)};
 deck.addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});
-prev.onclick=()=>go(cur-1);next.onclick=()=>go(cur===cards.length-1?0:cur+1);
+
 document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>go(cur+1));
 document.getElementById('again').onclick=()=>go(0);
 addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
